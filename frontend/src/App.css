@@ -1,0 +1,177 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+/* General styling */
+/* 
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: radial-gradient(circle at top, #1e253e, #2a4567, #0e1f2f);
+  color: #e0e0e0;
+  min-height: 100vh;
+}
+
+.App {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: start;
+  padding: 60px 20px;
+}
+
+
+.App-header {
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.App-header h1 {
+  color: #00e0ff;
+  font-size: 2.3rem;
+  text-shadow: 0 0 15px rgba(0, 224, 255, 0.8);
+}
+
+.App-header p {
+  color: #b0b0b0;
+  font-size: 1rem;
+  margin-top: 5px;
+  font-style: italic;
+}
+
+
+.url-input {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  max-width: 600px;
+  margin: 20px auto;
+}
+
+.url-input input {
+  flex: 1;
+  padding: 15px 20px;
+  font-size: 1rem;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  box-shadow: 0 0 8px rgba(0, 224, 255, 0.4);
+  transition: 0.3s;
+}
+
+.url-input input:focus {
+  box-shadow: 0 0 15px rgba(0, 224, 255, 0.9);
+}
+
+.url-input button {
+  padding: 15px 25px;
+  border-radius: 10px;
+  border: none;
+  background: linear-gradient(45deg, #00e0ff, #00ffa1);
+  color: #000;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.url-input input::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 0.9rem; 
+  letter-spacing: 0.3px; 
+}
+
+
+.result {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid #00e0ff;
+  border-radius: 15px;
+  padding: 25px 30px;
+  margin-top: 40px;
+  width: 100%;
+  max-width: 600px;
+  text-align: left;
+  box-shadow: 0 0 20px rgba(0, 224, 255, 0.3);
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+.result h2 {
+  color: #00ffa1;
+  margin-bottom: 10px;
+}
+
+.result p {
+  color: #ddd;
+  margin: 6px 0;
+  font-size: 1rem;
+}
+
+.App-link {
+  color: #00e0ff;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+  animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+  from {
+    filter: drop-shadow(0 0 5px #00e0ff);
+  }
+  to {
+    filter: drop-shadow(0 0 20px #00ffa1);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+} */
